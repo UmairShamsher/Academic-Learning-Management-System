@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+x64/
+x86/
+Debug/
+Release/
+
+# Qt generated files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Compiler/build files
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.tlog/
+*.log
+
+# Local database
+lms.db
