@@ -3,7 +3,7 @@
 This is our **Academic Learning Management System (LMS)** project, developed as part of our **second-semester OOP and Database coursework**.
 
 The main idea behind this project was to build a desktop application that could manage common academic activities in one place. While working on it, we focused on applying the concepts we learned in **C++, Object-Oriented Programming, GUI development, and databases** to an actual working project.
-<img width="1303" height="728" alt="image" src="https://github.com/user-attachments/assets/884f0772-2720-4849-9c7a-dfbf7b482348" />
+<img width="1000" height="728" alt="image" src="https://github.com/user-attachments/assets/884f0772-2720-4849-9c7a-dfbf7b482348" />
 
 
 ## 📌 About the Project
@@ -13,7 +13,7 @@ The Academic LMS is a **desktop-based application** developed using **C++ and Qt
 The project provides a simple interface for managing academic information and demonstrates how different parts of a software system can work together — from the GUI and application logic to database-related functionality.
 
 This project was built as a practical implementation of the concepts we studied during our semester rather than just as a theoretical assignment.
-<img width="1294" height="728" alt="image" src="https://github.com/user-attachments/assets/1faf2553-cea5-4979-95cd-6831d542ec80" />
+<img width="1000" height="728" alt="image" src="https://github.com/user-attachments/assets/1faf2553-cea5-4979-95cd-6831d542ec80" />
 
 ## 🛠️ Technologies Used
 
