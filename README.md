@@ -11,6 +11,7 @@ The Academic LMS is a **desktop-based application** developed using **C++ and Qt
 The project provides a simple interface for managing academic information and demonstrates how different parts of a software system can work together — from the GUI and application logic to database-related functionality.
 
 This project was built as a practical implementation of the concepts we studied during our semester rather than just as a theoretical assignment.
+<img width="1294" height="885" alt="image" src="https://github.com/user-attachments/assets/1faf2553-cea5-4979-95cd-6831d542ec80" />
 
 ## 🛠️ Technologies Used
 
